@@ -182,7 +182,7 @@ body {
 
 /* Start landing Sectoin  */
 .landing {
-  background-image: url("/image/images\ \(1\).jpg");
+  background-image: url("../image/images\ \(1\).jpg");
   background-repeat: no-repeat;
   background-size: cover;
   height: calc(100vh - 64px);
